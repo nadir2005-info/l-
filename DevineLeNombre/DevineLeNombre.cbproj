@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" ToolsVersion="14.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <ProjectType>CBProj</ProjectType>
+    <ProductVersion>1.0</ProductVersion>
+    <RootNamespace>DevineLeNombre</RootNamespace>
+    <ProjectGuid>{00000000-0000-0000-0000-000000000000}</ProjectGuid>
+    <OutputType>Application</OutputType>
+    <TargetFrameworkVersion>v4.6</TargetFrameworkVersion>
+  </PropertyGroup>
+  <ItemGroup>
+    <ClInclude Include="Unit1.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="Unit1.cpp" />
+    <ClCompile Include="main.cpp" />
+  </ItemGroup>
+</Project>
